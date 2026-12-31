@@ -46,7 +46,7 @@ local terminal    = [[
 ]]
 local fileManager = "thunar"
 local browser = "google-chrome-stable"
-local menu        = "hyprlauncher"
+local menu = "hyprlauncher"
 
 
 -------------------
@@ -59,9 +59,8 @@ local menu        = "hyprlauncher"
 -- Or execute your favorite apps at launch like this:
 -- 
 hl.on("hyprland.start", function ()
-  hl.exec_cmd(terminal)
   hl.exec_cmd("nm-applet")
-  hl.exec_cmd("waybar & hyprpaper & chrome")
+  hl.exec_cmd("waybar & hyprpaper")
 end)
 
 
