@@ -45,7 +45,8 @@ local terminal    = [[
     done
 ]]
 local fileManager = "thunar"
-local browser = "google-chrome-stable"
+-- local browser = "google-chrome-stable"
+local browser    = "gtk-launch $(xdg-settings get default-web-browser)"
 local menu = "hyprlauncher"
 
 
