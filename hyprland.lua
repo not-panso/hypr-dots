@@ -44,7 +44,7 @@ local terminal    = [[
         fi
     done
 ]]
-local fileManager = "dolphin"
+local fileManager = "thunar"
 local menu        = "hyprlauncher"
 
 
