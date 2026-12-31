@@ -22,6 +22,15 @@ hl.monitor({
     scale    = "auto",
 })
 
+-- Fix screen turning black for a few secs when fullscreening an hdr window
+hl.config({
+    render = {
+        cm_auto_hdr = 0,          -- Stops automatic HDR modesetting on fullscreen (0 = off, 1 = hdr, 2 = hdredid)
+        send_content_type = false, -- Stops reporting content-type hints that trigger monitor profile switches
+        direct_scanout = 0,       -- Disables direct scanout on fullscreen (0 = off, 1 = on, 2 = auto)
+    },
+})
+
 
 ---------------------
 ---- MY PROGRAMS ----
@@ -270,6 +279,14 @@ hl.device({
     sensitivity = -0.5,
 })
 
+-- Disable mouse acceleration and num lock on startup
+hl.config({
+    input = {
+        accel_profile = "flat",
+        numlock_by_default = false,
+    },
+})
+
 
 ---------------------
 ---- KEYBINDINGS ----
@@ -281,10 +298,10 @@ local mainMod = "SUPER" -- Sets "Windows" key as main modifier
 hl.bind(mainMod .. " + return", hl.dsp.exec_cmd(terminal))
 local closeWindowBind = hl.bind(mainMod .. " + Q", hl.dsp.window.close())
 -- closeWindowBind:set_enabled(false)
-hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
+-- hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
-hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
+hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))    -- dwindle only
 
@@ -381,24 +398,6 @@ hl.window_rule({
 ---------------------------------------------------------------------------------------------------------------------
 
 -- DO NOT CHANGE
--- Disable mouse acceleration and num lock on startup
-hl.config({
-    input = {
-        accel_profile = "flat",
-        numlock_by_default = false,
-    },
-})
-
--- Fix screen turning black for a few secs when fullscreening an hdr window
-hl.config({
-    render = {
-        cm_auto_hdr = 0,          -- Stops automatic HDR modesetting on fullscreen (0 = off, 1 = hdr, 2 = hdredid)
-        send_content_type = false, -- Stops reporting content-type hints that trigger monitor profile switches
-        direct_scanout = 0,       -- Disables direct scanout on fullscreen (0 = off, 1 = on, 2 = auto)
-    },
-})
-
-
 -- Keybinds
 -- Open Obsidian
 hl.bind("SUPER + X", hl.dsp.exec_cmd("obsidian"))
