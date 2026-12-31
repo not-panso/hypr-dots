@@ -47,12 +47,12 @@ local menu        = "hyprlauncher"
 
 -- Autostart necessary processes (like notifications daemons, status bars, etc.)
 -- Or execute your favorite apps at launch like this:
---
--- hl.on("hyprland.start", function ()
---   hl.exec_cmd(terminal)
---   hl.exec_cmd("nm-applet")
---   hl.exec_cmd("waybar & hyprpaper & firefox")
--- end)
+-- 
+hl.on("hyprland.start", function ()
+  hl.exec_cmd(terminal)
+  hl.exec_cmd("nm-applet")
+  hl.exec_cmd("waybar & hyprpaper & chrome")
+end)
 
 
 -------------------------------
@@ -278,8 +278,8 @@ hl.device({
 local mainMod = "SUPER" -- Sets "Windows" key as main modifier
 
 -- Example binds, see https://wiki.hypr.land/configuring/core/binds/ for more
-hl.bind(mainMod .. " + Q", hl.dsp.exec_cmd(terminal))
-local closeWindowBind = hl.bind(mainMod .. " + C", hl.dsp.window.close())
+hl.bind(mainMod .. " + return", hl.dsp.exec_cmd(terminal))
+local closeWindowBind = hl.bind(mainMod .. " + Q", hl.dsp.window.close())
 -- closeWindowBind:set_enabled(false)
 hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
@@ -377,3 +377,30 @@ hl.window_rule({
     move  = "20 monitor_h-120",
     float = true,
 })
+
+---------------------------------------------------------------------------------------------------------------------
+
+-- DO NOT CHANGE
+-- Disable mouse acceleration and num lock on startup
+hl.config({
+    input = {
+        accel_profile = "flat",
+        numlock_by_default = false,
+    },
+})
+
+-- Fix screen turning black for a few secs when fullscreening an hdr window
+hl.config({
+    render = {
+        cm_auto_hdr = 0,          -- Stops automatic HDR modesetting on fullscreen (0 = off, 1 = hdr, 2 = hdredid)
+        send_content_type = false, -- Stops reporting content-type hints that trigger monitor profile switches
+        direct_scanout = 0,       -- Disables direct scanout on fullscreen (0 = off, 1 = on, 2 = auto)
+    },
+})
+
+
+-- Keybinds
+-- Open Obsidian
+hl.bind("SUPER + X", hl.dsp.exec_cmd("obsidian"))
+-- Open Spotify
+hl.bind("SUPER + Z", hl.dsp.exec_cmd("spotify"))
