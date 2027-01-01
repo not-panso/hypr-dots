@@ -28,13 +28,13 @@
         "format-alt": "{:%a, %d. %b  %H:%M}"
     },
     "hyprland/workspaces": {
-        "format": "{name}: {icon}",
+        "format": "{name}",
         "format-icons": {
-            "1": "",
-            "2": "",
-            "3": "",
-            "4": "",
-            "5": "",
+            "1": "",
+            "2": "",
+            "3": "",
+            "4": "",
+            "5": "",
             "active": "",
             "default": ""
         },
