@@ -1,6 +1,12 @@
 # hypr-dots
 Hyprland dot files that I use and maintain
 
+# Installation
+```bash
+chmod +x install-dots.sh
+./install-dots.sh
+```
+
 # Usage
 ## Bindings
 `SUPER + F` maximaze

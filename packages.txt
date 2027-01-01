@@ -1,0 +1,8 @@
+hyprland
+awww
+waybar
+hyprlock
+hypridle
+thunar
+kitty
+rofi
