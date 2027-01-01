@@ -14,3 +14,5 @@ Hyprland dot files that I use and maintain
 `SUPER + D` apps menu
 
 `SUPER + Q` close active window
+
+`SUPER + W` change wallpaper
