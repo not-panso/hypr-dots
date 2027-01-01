@@ -9,12 +9,12 @@
 window#waybar {
     background-color: @background;
     color: @foreground;
-    border-radius: 0 0 10px 10px;
+    /* border-radius: 0 0 10px 10px; */
 }
 
 #workspaces {
     min-width: 100px;
-    font-size: 0.5rem;
+    font-size: 1rem;
     padding: 2px 4px;
     margin: 11px;
     border-radius: 99px;
@@ -33,4 +33,10 @@ window#waybar {
     background-color: @color6;
     min-width: 1.4rem;
     transition: all 200ms ease-in-out
+}
+
+#clock {
+    /* margin: 0 15px; */
+    font-weight: 700;
+    font-size: 1.12rem;
 }
