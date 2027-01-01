@@ -26,7 +26,7 @@ hl.config({
 
         -- Change transparency of focused and unfocused windows
         active_opacity   = 1.0,
-        inactive_opacity = 0.85,
+        inactive_opacity = 0.8,
 
         shadow = {
             enabled      = false,
