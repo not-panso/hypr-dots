@@ -25,7 +25,10 @@
         ]
     },
     "clock": {
-        "format-alt": "{:%a, %d. %b  %H:%M}"
+        "interval": 60,
+        "format": "{:%I:%M %p}",
+        "format-alt": "{:%d-%m-%Y}",
+        "tooltip-format": "{:%A, %B %d, %Y}"
     },
     "hyprland/workspaces": {
         "format": "{name}",
