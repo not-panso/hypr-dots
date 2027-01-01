@@ -7,3 +7,4 @@ thunar
 kitty
 rofi
 hyprshot
+pavucontrol
