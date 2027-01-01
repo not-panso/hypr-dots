@@ -1,15 +1,15 @@
 {
     "layer": "top",
     "modules-left": [
-        "sway/workspaces",
-        "sway/mode"
+        "pulseaudio",
+        "cava"
     ],
     "modules-center": [
-        "sway/window"
+        "clock",
+        "hyprland/workspaces"
     ],
     "modules-right": [
-        "battery",
-        "clock"
+        "battery"
     ],
     "sway/window": {
         "max-length": 50
@@ -39,8 +39,7 @@
             "default": ""
         },
         "persistent-workspaces": {
-            "*": 5, // 5 workspaces by default on every monitor
-            "HDMI-A-1": 3 // but only three on HDMI-A-1
+            "*": 5 // 5 workspaces by default on every monitor
         }
     }
 }
