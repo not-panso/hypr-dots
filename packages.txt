@@ -6,3 +6,4 @@ hypridle
 thunar
 kitty
 rofi
+hyprshot
