@@ -52,7 +52,7 @@ hl.env("HYPRCURSOR_SIZE", "24")
 ---- LOOK AND FEEL ----
 -----------------------
 require("modules.look")
-require("modules.anim")
+require("modules.animations")
 
 -- Ref https://wiki.hypr.land/configuring/core/rules/workspace-rules/
 -- "Smart gaps" / "No gaps when only"
@@ -171,6 +171,7 @@ hl.config({
 ---- KEYBINDINGS ----
 ---------------------
 require("modules.binds")
+require("modules.user-binds")
 
 
 
@@ -223,11 +224,3 @@ hl.window_rule({
     float = true,
 })
 
----------------------------------------------------------------------------------------------------------------------
-
--- DO NOT CHANGE
--- Keybinds
--- Open Obsidian
-hl.bind("SUPER + X", hl.dsp.exec_cmd("obsidian"))
--- Open Spotify
-hl.bind("SUPER + Z", hl.dsp.exec_cmd("spotify"))
