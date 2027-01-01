@@ -1,16 +1,19 @@
 {
     "layer": "top",
     "modules-left": [
-        "pulseaudio",
-        "cava"
+        "sway/workspaces",
+        "sway/mode"
     ],
     "modules-center": [
-        "clock",
-        "hyprland/workspaces"
+        "sway/window"
     ],
     "modules-right": [
-        "battery"
+        "battery",
+        "clock"
     ],
+    "sway/window": {
+        "max-length": 50
+    },
     "battery": {
         "format": "{capacity}% {icon}",
         "format-icons": [
