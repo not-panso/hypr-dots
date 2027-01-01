@@ -11,5 +11,5 @@ cp -r ./waybar ~/.config
 
 pkill waybar
 hyprctl reload >/dev/null
-waybar &
+waybar >/dev/null & disown
 echo "Installed successfully"
