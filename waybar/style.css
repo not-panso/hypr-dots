@@ -1,2 +1,13 @@
 /* Wallust colors */
 @import url("colors.css");
+
+* {
+    all: unset;
+    font-family: 'JetBrainsMono Nerd Font', monospace;
+}
+
+window#waybar {
+    background-color: @bg0;
+    color: @fg;
+    border-radius: 0 0 10px 10px;
+}
