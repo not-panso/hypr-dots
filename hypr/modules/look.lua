@@ -15,9 +15,7 @@ hl.config({
         resize_on_border = false,
 
         -- Please see https://wiki.hypr.land/configuring/extra/tearing/ before you turn this on
-        allow_tearing = false,
-
-        layout = "dwindle",
+        allow_tearing = false
     },
 
     decoration = {
