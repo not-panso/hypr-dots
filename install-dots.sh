@@ -8,5 +8,4 @@ cp -r ~/projects/hypr-dots/wallust ~/.config/
 cp -r ~/projects/hypr-dots/kitty ~/.config/
 
 hyprctl reload >/dev/null
-
 echo "Installed successfully"
