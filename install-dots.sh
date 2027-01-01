@@ -9,5 +9,7 @@ cp -r ./wallust ~/.config/
 cp -r ./kitty ~/.config/
 cp -r ./waybar ~/.config
 
+pkill waybar
 hyprctl reload >/dev/null
+waybar &
 echo "Installed successfully"
