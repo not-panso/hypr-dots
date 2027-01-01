@@ -9,27 +9,9 @@
 -- Create your files separately and then require them like this:
 -- require("myColors")
 
-
-------------------
----- MONITORS ----
-------------------
-
--- See https://wiki.hypr.land/configuring/core/monitors/
-hl.monitor({
-    output   = "",
-    mode     = "preferred",
-    position = "auto",
-    scale    = "auto",
-})
-
--- Fix screen turning black for a few secs when fullscreening an hdr window
-hl.config({
-    render = {
-        cm_auto_hdr = 0,          -- Stops automatic HDR modesetting on fullscreen (0 = off, 1 = hdr, 2 = hdredid)
-        send_content_type = false, -- Stops reporting content-type hints that trigger monitor profile switches
-        direct_scanout = 0,       -- Disables direct scanout on fullscreen (0 = off, 1 = on, 2 = auto)
-    },
-})
+require("modules.monitors")
+require("modules.binds")
+require("modules.autostart")
 
 
 ---------------------
@@ -45,23 +27,9 @@ local terminal    = [[
     done
 ]]
 local fileManager = "thunar"
-local browser    = "gtk-launch $(xdg-settings get default-web-browser)"
-local menu = "hyprlauncher"
+local menu        = "hyprlauncher"
 
 
--------------------
----- AUTOSTART ----
--------------------
-
--- See https://wiki.hypr.land/configuring/core/autostart/
-
--- Autostart necessary processes (like notifications daemons, status bars, etc.)
--- Or execute your favorite apps at launch like this:
--- 
-hl.on("hyprland.start", function ()
-  hl.exec_cmd("nm-applet")
-  hl.exec_cmd("waybar & awww-daemon")
-end)
 
 
 -------------------------------
@@ -146,8 +114,6 @@ hl.config({
         enabled = true,
     },
 })
-
-require("colors")
 
 -- Default curves and animations, see https://wiki.hypr.land/configuring/core/animations/
 hl.curve("easeOutQuint",   { type = "bezier", points = { {0.23, 1},    {0.32, 1}    } })
@@ -241,7 +207,7 @@ hl.config({
 
 hl.config({
     layers = {
-        allow_new_top_layers_over_existing_fullscreen = true, -- Set to false to make newly mapped top layers render below existing covering fullscreen window
+        allow_new_top_layers_over_existing_fullscreen = true, -- Set to false to maf newly mapped top layers render below existing covering fullscreen window
     },
 })
 
@@ -281,26 +247,7 @@ hl.device({
     sensitivity = -0.5,
 })
 
--- Disable mouse acceleration and num lock on startup
-hl.config({
-    input = {
-        accel_profile = "flat",
-        numlock_by_default = false,
-    },
-})
 
-
----------------------
----- KEYBINDINGS ----
----------------------
-local keybinds = require("hyprland-keybinds")
-keybinds.setup({
-    mainMod     = "SUPER", -- Sets "Windows" key as main modifier
-    terminal    = terminal,
-    fileManager = fileManager,
-    browser     = browser,
-    menu        = menu,
-})
 
 
 --------------------------------
@@ -351,12 +298,3 @@ hl.window_rule({
     move  = "20 monitor_h-120",
     float = true,
 })
-
----------------------------------------------------------------------------------------------------------------------
-
--- DO NOT CHANGE
--- Keybinds
--- Open Obsidian
-hl.bind("SUPER + X", hl.dsp.exec_cmd("obsidian"))
--- Open Spotify
-hl.bind("SUPER + Z", hl.dsp.exec_cmd("spotify"))
