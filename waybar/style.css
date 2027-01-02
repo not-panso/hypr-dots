@@ -22,7 +22,7 @@ window#waybar {
 
 #workspaces button.active {
   background: @highlight;
-  color: @foreground;
+  color: @color6;
   font-weight: 700;
 }
 
