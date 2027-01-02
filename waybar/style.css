@@ -31,7 +31,6 @@ window#waybar {
   color: @color6;
 }
 
-#window,
 #clock {
   padding: 0 10px;
   font-weight: 700;
