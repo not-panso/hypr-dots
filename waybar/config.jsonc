@@ -15,7 +15,7 @@
     },
     "clock": {
         "interval": 60,
-        "format": "{:%I:%M %p}",
+        "format": "󰥔 {:%I:%M %p}",
         "format-alt": "{:%d-%m-%Y}",
         "tooltip-format": "{:%A, %B %d, %Y}"
     },
