@@ -21,9 +21,13 @@ window#waybar {
 }
 
 #workspaces button.active {
-  background: @highlight;
-  color: @color6;
+  background: @color7;
+  color: @color9;
   font-weight: 700;
+}
+
+#workspaces button.urgent {
+
 }
 
 #pulseaudio,
