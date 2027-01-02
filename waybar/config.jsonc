@@ -1,6 +1,6 @@
 {
     "layer": "top",
-    "modules-left": ["hyprland/workspaces", "hyprland/mode", "hyprland/window"],
+    "modules-left": ["hyprland/workspaces", "hyprland/mode"],
     "modules-center": ["clock"],
     "modules-right": ["battery", "pulseaudio"],
     "sway/window": {
